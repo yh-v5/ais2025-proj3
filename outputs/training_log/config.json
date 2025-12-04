@@ -1,0 +1,9 @@
+{
+  "n_input": 16,
+  "n_output": 4,
+  "t_w": 2,
+  "t_steps": 8,
+  "n_epochs": 10,
+  "patterns_per_epoch": 16,
+  "seed": 42
+}
